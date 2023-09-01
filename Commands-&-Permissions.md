@@ -8,12 +8,10 @@
 
 <hr>
 
-### AlonsoLevels Boosters
+### Staff Chat
 []: Optional; <>: Compulsory <br>
-* `/booster` - (no permission) - Display help menu. <br>
-* `/booster status` - (no permission) - Display booster status. <br>
-* `/booster activate` - (booster.use) - Activate a booster. <br>
-* `/abooster modifier <amount>` - (booster.admin) - Modify the global multiplier. <br>
+* `/sc <message>` - (staffchat.use) - Send a message in staff chat. <br>
+* `/sct` - (staffchat.use) - Enable or disable chat mode in staff chat. <br>
 
 <hr>
 
